@@ -1,4 +1,4 @@
-Home </br> 
-Plano de ensino</br>
-Tutoriais </br>
-Livro</br>
+* Home 
+* Plano de ensino
+* Tutoriais
+* Livro
