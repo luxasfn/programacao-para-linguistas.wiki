@@ -1,4 +1,4 @@
-Programação para linguístas
+
 
 * Professor Pablo Arantes
 * Plano de ensino
