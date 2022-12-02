@@ -1,6 +1,6 @@
-Welcome to the programacao-para-linguistas wiki!
+Programação para linguístas
 
-Professor Pablo Arantes
-Plano de ensino
-Tutoriais
-Livro
+* Professor Pablo Arantes
+* Plano de ensino
+* Tutoriais
+* Livro
