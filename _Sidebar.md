@@ -2,4 +2,4 @@
 * Professor Pablo Arantes
 * Plano de ensino
 * Tutoriais
-* Livro
+* R para linguistas
